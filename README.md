@@ -1,0 +1,1 @@
+This project uses Python to create a GUI Grade Checker application. The user enters a numeric grade, and the program determines and displays the letter grade result through a graphical user interface.  Language used: Python Libraries used: tkinter
